@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "n",
+  "account_id": "67f5925c6de4f041164d1dc1b10c986b",
+  "compatibility_date": "2025-09-24",
+  "compatibility_flags": ["nodejs_compat"],
+  "main": "src/server.ts",
+  "kv_namespaces": [
+    {
+      "binding": "orders",
+      "id": "74f05ff9dde842d9936a9d66dbf5cbae",
+    },
+  ],
+}
